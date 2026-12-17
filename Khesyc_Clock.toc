@@ -1,7 +1,10 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Khes'yc Clock
 ## Author: A. L. Hardy
-## Version: 1.1.261013
+## Version: 1.1.261217
+## X-Curse-Project-ID: 1439200
+## X-Wago-ID: bGoyMp60
+## X-WoWI-ID: 27016
 ##SavedVariables: kc_xOffset, kc_yOffset, kc_showClock, kc_useMilitary, kc_showTimer, kc_showTimerInCombat, kc_playMusic, kc_soundFile
 
 Khesyc_Clock_Settings.lua
